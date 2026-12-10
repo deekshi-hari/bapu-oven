@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+
+/*
+ * Bapu's Oven design tokens, taken from the logo:
+ *   cream  - the logo's background (#fdf0e0) and lighter/darker steps
+ *   cocoa  - the dark chocolate lettering (#2b1500) and softer browns for text
+ *   gold   - the wheat and ornament gold
+ *   ember  - the oven fire, used sparingly for highlights
+ * Use them as Tailwind classes: bg-cream-100, text-cocoa-900, ring-gold-500 ...
+ */
+@theme {
+  --color-cream-50: #fffaf3;
+  --color-cream-100: #fdf0e0;
+  --color-cream-200: #f6e3c9;
+  --color-cream-300: #ecd2ad;
+
+  --color-cocoa-500: #8a5a2e;
+  --color-cocoa-600: #6f4520;
+  --color-cocoa-700: #553213;
+  --color-cocoa-800: #3d2108;
+  --color-cocoa-900: #2b1500;
+  /* The sidebar: a lighter, warmer chocolate than the lettering. */
+  --color-sidebar: #5a3619;
+
+  --color-gold-300: #dcb77c;
+  --color-gold-400: #c9974e;
+  --color-gold-500: #b07a35;
+  --color-gold-600: #8f5f24;
+
+  --color-ember-500: #e0741f;
+  /* The Pay button: white text on it passes WCAG AA (4.6:1). */
+  --color-ember-600: #b85a16;
+  --color-ember-700: #9a4a10;
+
+  /* Status colours: the same on badges and charts (FRONTEND_PLAN.md §7, §8). */
+  --color-paid: #2f7d4f;
+  --color-upi: #3d6fa6;
+  --color-credit: #c2841a;
+  --color-overdue: #b83227;
+  --color-cancelled: #8a8178;
+
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Playfair Display', ui-serif, Georgia, serif;
+}
+
+/* The sidebar's menu: a slim scrollbar in the sidebar's colours, only while hovered. */
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+.sidebar-scroll:hover {
+  scrollbar-color: rgb(255 250 243 / 0.3) transparent;
+}
+
+@layer base {
+  html {
+    @apply bg-cream-100 text-cocoa-900 antialiased;
+  }
+
+  /*
+   * White mouse pointers everywhere (public/cursors/), with a thin dark outline
+   * so they show on the cream background. The numbers are each pointer's tip.
+   * Anything you can click gets the hand, including every <button>: Tailwind 4
+   * leaves buttons with the plain arrow, which is why it was missing before.
+   */
+  html {
+    cursor: url('/cursors/arrow.svg') 5 3, default;
+  }
+  a[href],
+  button,
+  summary,
+  select,
+  label:has(input[type='checkbox'], input[type='radio']),
+  input[type='checkbox'],
+  input[type='radio'],
+  [role='button'],
+  [role='menuitem'],
+  [role='option'],
+  [role='tab'],
+  [role='switch'],
+  [draggable='true'],
+  .clickable {
+    cursor: url('/cursors/hand.svg') 12 2, pointer;
+  }
+  input:not([type='checkbox'], [type='radio'], [type='button'], [type='submit']),
+  textarea,
+  [contenteditable='true'] {
+    cursor: url('/cursors/text.svg') 16 16, text;
+  }
+  :disabled,
+  [aria-disabled='true'],
+  [data-disabled] {
+    cursor: url('/cursors/not-allowed.svg') 16 16, not-allowed;
+  }
+}

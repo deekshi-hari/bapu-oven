@@ -1,0 +1,215 @@
+/*
+ * The login page's animated logo (AnimatedLogo.tsx).
+ *
+ *   0.3 s  on a plain background, B, A, P, U, ', S fall from the top one by one
+ *          and bounce into place
+ *   2.3 s  when the last letter has settled, the rest of the badge appears
+ *          (ring, tagline, wheat, OVEN, EST. 2025)
+ *   2.6 s  the oven rises into place; its fire keeps moving, its glow flickers,
+ *          and a few sparks float up, for as long as the page is open
+ *
+ * Every layer is a full-size transparent image on the same square canvas, so
+ * they line up exactly. People who ask their device for less motion get the
+ * finished logo with still flames.
+ */
+
+.logo-anim {
+  position: relative;
+  aspect-ratio: 1;
+}
+
+.logo-anim .logo-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Nothing shows until every image has loaded, so the story starts from the beginning. */
+.logo-anim:not(.is-playing) > * {
+  opacity: 0;
+}
+
+/* 1. the letters, one by one (--i = 0 … 5), each tilting around its own centre */
+.logo-anim.is-playing .logo-letter {
+  animation: logo-letter-fall 0.85s both;
+  animation-delay: calc(0.3s + var(--i) * 0.22s);
+}
+
+/* 2. the rest of the badge, once the last letter (0.3 + 5 × 0.22 + 0.85 s) has settled */
+.logo-anim.is-playing .logo-base {
+  transform-origin: 50% 62%;
+  animation: logo-badge-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 2.3s;
+}
+
+/* Something placed right after the logo (e.g. a caption) that should appear with the badge. */
+.logo-anim:not(.is-playing) + .logo-after {
+  opacity: 0;
+}
+.logo-anim.is-playing + .logo-after {
+  animation: logo-badge-in 0.7s ease-out both;
+  animation-delay: 2.3s;
+}
+
+/* 3. the oven, its fire, glow and sparks */
+.logo-anim.is-playing .logo-oven {
+  transform-origin: 50% 52%;
+  animation: logo-oven-rise 0.9s cubic-bezier(0.22, 1.1, 0.36, 1.15) both;
+  animation-delay: 2.6s;
+}
+
+.logo-fire {
+  position: absolute;
+  background-repeat: no-repeat;
+  background-size: 2000% 100%; /* 20 frames side by side */
+  animation: logo-fire-frames 1.5s steps(20) infinite;
+}
+
+.logo-glow {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgb(255 176 72 / 0.55),
+    rgb(255 128 32 / 0.2) 55%,
+    transparent 80%
+  );
+  mix-blend-mode: screen;
+  animation: logo-glow 2.4s ease-in-out infinite;
+}
+
+.logo-sparks {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 50% 50% 0 0 / 70% 70% 0 0;
+}
+
+.logo-spark {
+  position: absolute;
+  bottom: 0;
+  width: 3%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3c4 0%, #ffb347 45%, rgb(255 120 20 / 0) 70%);
+  opacity: 0;
+  animation: logo-spark 2.2s ease-out infinite;
+}
+
+@keyframes logo-badge-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes logo-letter-fall {
+  0% {
+    opacity: 1;
+    transform: translateY(-120vh) rotate(-8deg);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); /* speeding up as it falls */
+  }
+  58% {
+    transform: translateY(1.4%) rotate(1deg); /* lands a little low … */
+    animation-timing-function: ease-out;
+  }
+  74% {
+    transform: translateY(-1.8%) rotate(-0.5deg); /* … bounces … */
+    animation-timing-function: ease-in;
+  }
+  88% {
+    transform: translateY(0.4%);
+    animation-timing-function: ease-out;
+  }
+  100% {
+    opacity: 1;
+    transform: none; /* … and settles */
+  }
+}
+
+@keyframes logo-oven-rise {
+  from {
+    opacity: 0;
+    transform: translateY(5%) scale(0.8);
+    filter: brightness(1.5) saturate(1.2);
+  }
+  55% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes logo-fire-frames {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: calc(100% * 20 / 19) 0;
+  }
+}
+
+@keyframes logo-glow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  18% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+  33% {
+    opacity: 0.5;
+  }
+  52% {
+    opacity: 0.95;
+    transform: scale(1.06);
+  }
+  70% {
+    opacity: 0.6;
+    transform: scale(0.98);
+  }
+  86% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes logo-spark {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(1);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--drift), -420%) scale(0.4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-anim.is-playing > *,
+  .logo-anim.is-playing .logo-letter,
+  .logo-anim.is-playing .logo-oven,
+  .logo-anim + .logo-after {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .logo-fire,
+  .logo-glow,
+  .logo-sparks {
+    display: none; /* the oven layer keeps its own, still flames */
+  }
+}

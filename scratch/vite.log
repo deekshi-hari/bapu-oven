@@ -1,0 +1,433 @@
+
+> bakery-frontend@0.0.0 dev
+> vite --host 127.0.0.1
+
+
+  VITE v8.3.8  ready in 361 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+2:04:41 PM [vite] (client) [optimizer] bundling dependencies...
+2:05:06 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx
+2:05:11 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx
+2:05:18 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx
+2:05:22 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx
+2:05:26 PM [vite] (client) hmr update /src/index.css, /src/pages/auth/LoginPage.tsx
+2:05:37 PM [vite] (client) hmr update /src/index.css, /src/pages/auth/LoginPage.tsx
+2:05:37 PM [vite] (client) hmr update /src/index.css, /src/pages/auth/LoginPage.tsx
+2:06:02 PM [vite] (client) hmr update /src/index.css
+2:35:42 PM [vite] (client) hmr update /src/index.css
+2:36:01 PM [vite] (client) hmr update /src/index.css
+2:36:32 PM [vite] (client) hmr update /src/index.css
+2:37:17 PM [vite] (client) hmr update /src/index.css
+2:38:06 PM [vite] (client) page reload src/main.tsx
+2:38:06 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+2:38:10 PM [vite] (client) [optimizer] bundling dependencies...
+2:38:10 PM [vite] (client) hmr update /src/index.css, /src/pages/auth/LoginPage.tsx
+2:38:10 PM [vite] (client) hmr update /src/index.css, /src/pages/auth/LoginPage.tsx
+2:38:37 PM [vite] (client) [optimizer] bundling dependencies...
+2:38:43 PM [vite] (client) hmr update /src/index.css, /src/layout/TopBar.tsx
+2:38:43 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HomeHeader.tsx
+2:38:43 PM [vite] (client) hmr update /src/index.css, /src/pages/home/SalesByHourCard.tsx
+2:38:43 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HeldBillsCard.tsx
+2:38:43 PM [vite] (client) hmr update /src/index.css, /src/pages/home/MoneyOwedCard.tsx
+2:38:43 PM [vite] (client) hmr update /src/index.css, /src/pages/home/LastSevenDaysCard.tsx
+2:38:49 PM [vite] (client) dependencies optimized: @headlessui/react, @tanstack/react-query, react-router, recharts
+2:38:49 PM [vite] (client) optimized dependencies changed. reloading
+2:38:56 PM [vite] vite.config.ts changed, restarting server...
+2:38:57 PM [vite] server restarted.
+2:39:19 PM [vite] (client) hmr update /src/index.css
+2:39:19 PM [vite] (client) hmr update /src/index.css
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/layout/TopBar.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/layout/TopBar.tsx, /src/pages/home/HomeHeader.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/TodayFigures.tsx, /src/components/ui/Money.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/layout/Sidebar.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/components/ui/Card.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/charts/ChartCard.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/pages/home/SalesByHourCard.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/pages/home/LastSevenDaysCard.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/pages/home/PaymentMixCard.tsx
+2:41:19 PM [vite] (client) hmr update /src/index.css, /src/pages/home/MoneyOwedCard.tsx
+2:41:54 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HomePreviewBar.tsx
+2:41:54 PM [vite] (client) hmr update /src/index.css
+2:42:38 PM [vite] (client) hmr update /src/index.css
+2:48:30 PM [vite] vite.config.ts changed, restarting server...
+2:48:32 PM [vite] server restarted.
+2:48:37 PM [vite] (client) hmr update /src/auth/RequireAuth.tsx, /src/index.css
+2:48:39 PM [vite] (client) page reload src/routes.tsx
+2:48:42 PM [vite] (client) page reload src/routes.tsx
+2:48:42 PM [vite] (client) page reload src/pages/auth/LoginPreviewBar.tsx
+2:48:42 PM [vite] (client) hmr update /src/index.css, /src/pages/auth/LoginPage.tsx
+2:48:42 PM [vite] (client) Pre-transform error: Failed to load url /src/pages/auth/LoginPreviewBar.tsx (resolved id: /home/model/bakery/frontend/src/pages/auth/LoginPreviewBar.tsx) in /home/model/bakery/frontend/src/pages/auth/LoginPage.tsx. Does the file exist?
+2:48:46 PM [vite] (client) hmr update /src/index.css, /src/pages/auth/LoginPage.tsx
+2:48:46 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx, /src/index.css
+2:48:51 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx
+2:48:51 PM [vite] (client) page reload src/api/mock/dashboardSamples.ts
+2:48:51 PM [vite] (client) page reload src/api/mock/previewMode.ts
+2:48:51 PM [vite] (client) page reload src/pages/home/HomePreviewBar.tsx
+2:48:51 PM [vite] (client) page reload src/api/client.ts
+2:48:51 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx
+2:48:51 PM [vite] (client) hmr update /src/pages/home/HomePage.tsx, /src/index.css
+2:48:51 PM [vite] (client) hmr update /src/index.css, /src/pages/home/LastSevenDaysCard.tsx
+2:49:07 PM [vite] (client) hmr update /src/index.css, /src/layout/UserMenu.tsx
+2:51:33 PM [vite] (client) page reload src/api/client.ts
+2:51:33 PM [vite] (client) hmr update /src/index.css
+2:51:33 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HomeHeader.tsx
+2:55:55 PM [vite] (client) hmr update /src/index.css
+3:07:32 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx, /src/layout/Sidebar.tsx, /src/pages/system/Splash.tsx
+3:07:38 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx, /src/layout/Sidebar.tsx, /src/pages/system/Splash.tsx
+3:07:46 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx, /src/index.css
+3:08:56 PM [vite] (client) hmr update /src/components/brand/animatedLogo.css, /src/index.css
+3:09:48 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:09:54 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:09:55 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:09:59 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:09:59 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:02 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:03 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:06 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:07 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:10 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:12 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:15 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:18 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:21 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:26 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:30 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:32 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:10:35 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:11:14 PM [vite] (client) hmr update /src/index.css
+3:16:13 PM [vite] (client) hmr update /src/components/brand/animatedLogo.css, /src/index.css
+3:16:13 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx, /src/index.css
+3:16:13 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx, /src/index.css
+3:16:13 PM [vite] (client) hmr update /src/index.css
+3:16:45 PM [vite] (client) hmr update /src/index.css
+3:16:45 PM [vite] (client) hmr update /src/components/brand/animatedLogo.css, /src/index.css
+3:16:45 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx, /src/index.css
+3:16:59 PM [vite] (client) hmr update /src/index.css
+3:17:03 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:07 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:08 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:12 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:12 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:16 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:17 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:20 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:22 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:25 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:27 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:30 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:31 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:33 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:34 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:17:37 PM [vite] (client) hmr update /src/components/brand/AnimatedLogo.tsx
+3:25:44 PM [vite] (client) hmr update /src/index.css
+3:25:44 PM [vite] (client) hmr update /src/index.css, /src/components/ui/Button.tsx
+3:25:44 PM [vite] (client) hmr update /src/pages/auth/LoginPage.tsx, /src/index.css
+3:25:46 PM [vite] (client) hmr update /src/index.css
+3:25:46 PM [vite] (client) hmr update /src/index.css, /src/layout/Sidebar.tsx
+3:26:06 PM [vite] (client) page reload src/main.tsx
+3:26:54 PM [vite] (client) hmr update /src/index.css, /src/components/ui/Button.tsx
+3:27:03 PM [vite] (client) hmr update /src/index.css
+3:27:23 PM [vite] (client) hmr update /src/index.css
+3:27:39 PM [vite] (client) page reload src/layout/navigation.ts
+3:27:39 PM [vite] (client) page reload src/routes.tsx
+3:27:46 PM [vite] (client) hmr update /src/index.css
+3:28:12 PM [vite] (client) hmr update /src/index.css
+3:28:44 PM [vite] (client) hmr update /src/index.css, /src/layout/NavList.tsx
+3:28:44 PM [vite] (client) hmr update /src/index.css, /src/layout/BottomNav.tsx
+3:28:44 PM [vite] (client) hmr update /src/index.css
+3:30:40 PM [vite] (client) hmr update /src/auth/AuthProvider.tsx, /src/pages/auth/LoginPage.tsx, /src/pages/home/HomePage.tsx, /src/auth/RequireAuth.tsx, /src/pages/home/HomeHeader.tsx, /src/layout/BottomNav.tsx, /src/layout/NavList.tsx, /src/auth/Can.tsx, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/layout/UserMenu.tsx and 2 more
+3:30:40 PM [vite] (client) hmr update /src/auth/AuthProvider.tsx, /src/index.css
+3:30:40 PM [vite] (client) hmr update /src/auth/RequireAuth.tsx, /src/index.css
+3:32:26 PM [vite] (client) hmr update /src/index.css
+3:40:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx
+3:40:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx
+3:40:20 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx
+3:40:36 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+3:40:36 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+3:40:36 PM [vite] (client) hmr update /src/index.css
+3:40:36 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/UnitsPage.tsx
+3:40:45 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/CategoriesPage.tsx
+3:40:45 PM [vite] (client) hmr update /src/index.css
+3:40:58 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx
+3:41:44 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/CategoriesPage.tsx
+3:41:44 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/CategoriesPage.tsx
+3:41:44 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/UnitsPage.tsx
+3:41:44 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/CategoriesPage.tsx
+3:41:44 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+3:48:59 PM [vite] (client) page reload src/api/client.ts
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx, /src/pages/catalog/ProductFormPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx, /src/pages/catalog/ProductFormPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx, /src/pages/catalog/ProductFormPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/CategoriesPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/UnitsPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductFormPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx, /src/pages/catalog/ProductFormPage.tsx
+3:49:38 PM [vite] (client) hmr update /src/index.css
+3:49:45 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx, /src/pages/catalog/ProductFormPage.tsx
+3:49:45 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+3:49:51 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductFormPage.tsx
+3:52:22 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/UnitDialog.tsx
+3:53:16 PM [vite] (client) hmr update /src/index.css, /src/components/ui/Badge.tsx
+3:53:34 PM [vite] (client) page reload src/layout/navigation.ts
+3:53:34 PM [vite] (client) page reload src/routes.tsx
+3:54:37 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+3:54:37 PM [vite] (client) hmr update /src/index.css
+3:54:37 PM [vite] (client) hmr update /src/index.css
+3:54:37 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/ProductsPage.tsx
+3:55:32 PM [vite] (client) hmr update /src/index.css
+4:12:08 PM [vite] (client) hmr update /src/layout/AppShell.tsx, /src/index.css
+4:12:08 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+4:12:08 PM [vite] (client) hmr update /src/index.css
+4:12:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/ProductFormPage.tsx, /src/pages/catalog/ProductDetailPage.tsx
+4:12:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx, /src/pages/catalog/ProductFormPage.tsx, /src/pages/catalog/ProductDetailPage.tsx
+4:12:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+4:12:16 PM [vite] (client) hmr update /src/index.css
+4:12:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx
+4:12:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductDetailPage.tsx
+4:12:16 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductFormPage.tsx
+4:12:24 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductFormPage.tsx
+4:12:39 PM [vite] (client) hmr update /src/index.css
+4:13:29 PM [vite] (client) hmr update /src/index.css, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/CategoriesPage.tsx, /src/pages/catalog/CategoryDialog.tsx, /src/pages/catalog/UnitsPage.tsx, /src/pages/catalog/UnitDialog.tsx, /src/pages/catalog/ProductFormPage.tsx, /src/pages/catalog/ProductDetailPage.tsx
+4:26:12 PM [vite] (client) hmr update /src/index.css, /src/layout/Sidebar.tsx
+4:26:12 PM [vite] (client) hmr update /src/index.css, /src/layout/NavList.tsx
+4:26:12 PM [vite] (client) hmr update /src/index.css
+4:27:33 PM [vite] (client) hmr update /src/index.css
+4:27:33 PM [vite] (client) hmr update /src/index.css
+4:27:37 PM [vite] (client) hmr update /src/index.css
+4:27:38 PM [vite] (client) hmr update /src/index.css
+4:30:57 PM [vite] (client) page reload src/config/dataSources.ts
+4:30:57 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx
+4:31:27 PM [vite] (client) hmr update /src/layout/AppShell.tsx, /src/index.css
+4:31:27 PM [vite] (client) hmr update /src/index.css, /src/layout/TopBar.tsx
+4:31:27 PM [vite] (client) hmr update /src/index.css, /src/layout/MobileMenu.tsx
+4:31:41 PM [vite] (client) hmr update /src/index.css, /src/components/ui/Button.tsx
+4:32:29 PM [vite] (client) hmr update /src/index.css
+4:33:22 PM [vite] (client) page reload src/routes.tsx
+4:33:22 PM [vite] (client) page reload src/layout/navigation.ts
+4:33:39 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/BillingPage.tsx
+4:33:39 PM [vite] (client) hmr update /src/pages/billing/BillingPage.tsx, /src/index.css
+4:34:31 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx
+4:34:31 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HeldBillsCard.tsx
+4:34:49 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/HomeHeader.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/components/ui/Money.tsx, /src/pages/catalog/ProductsPage.tsx, /src/pages/catalog/ProductFormPage.tsx, /src/pages/catalog/ProductDetailPage.tsx, /src/pages/billing/ProductPanel.tsx and 8 more
+4:34:49 PM [vite] (client) hmr update /src/index.css
+4:34:54 PM [vite] (client) hmr update /src/index.css
+4:35:23 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx
+4:35:51 PM [vite] (client) hmr update /src/index.css, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/PaymentMixCard.tsx
+4:36:09 PM [vite] (client) page reload src/routes.tsx
+4:36:09 PM [vite] (client) page reload src/layout/navigation.ts
+4:36:25 PM [vite] (client) hmr update /src/index.css
+4:36:25 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/WeightDialog.tsx, /src/pages/billing/CartPanel.tsx
+4:36:25 PM [vite] (client) hmr update /src/index.css
+4:36:25 PM [vite] (client) hmr update /src/index.css
+4:36:35 PM [vite] (client) hmr update /src/index.css, /src/components/ui/SampleDataNote.tsx
+4:36:35 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HeldBillsCard.tsx
+4:36:36 PM [vite] (client) hmr update /src/index.css, /src/pages/home/MoneyOwedCard.tsx
+4:38:56 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CartPanel.tsx
+4:38:56 PM [vite] (client) hmr update /src/pages/billing/BillingPage.tsx, /src/index.css
+4:38:56 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/PayDialog.tsx
+4:40:29 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/PayDialog.tsx
+4:41:14 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/PayDialog.tsx
+4:42:24 PM [vite] (client) hmr update /src/components/ui/ToastProvider.tsx, /src/index.css
+4:42:24 PM [vite] (client) hmr update /src/pages/billing/BillingPage.tsx, /src/index.css
+4:44:55 PM [vite] (client) hmr update /src/components/ui/ToastProvider.tsx, /src/index.css
+4:44:55 PM [vite] (client) hmr update /src/pages/billing/BillingPage.tsx, /src/index.css
+4:45:31 PM [vite] (client) hmr update /src/index.css
+4:46:27 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/ProductPanel.tsx
+4:46:42 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CartPanel.tsx
+4:46:42 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/PayDialog.tsx
+4:47:38 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx, /src/pages/billing/CartPanel.tsx
+4:47:38 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx
+4:47:44 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx
+4:48:31 PM [vite] (client) hmr update /src/pages/billing/BillingPage.tsx, /src/index.css
+4:49:04 PM [vite] (client) hmr update /src/index.css
+4:49:05 PM [vite] (client) hmr update /src/index.css
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/customers/CustomersPage.tsx
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CreditNotesPage.tsx
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/OutstandingPage.tsx
+5:38:19 PM [vite] (client) hmr update /src/index.css
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/BillNumbersPage.tsx
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/BillsPage.tsx
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/BillDetailPage.tsx
+5:38:19 PM [vite] (client) hmr update /src/pages/billing/BillingPage.tsx, /src/index.css
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/HeldBillsPage.tsx
+5:38:19 PM [vite] (client) hmr update /src/index.css
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/home/MoneyOwedCard.tsx
+5:38:19 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HeldBillsCard.tsx
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/HeldBillsCard.tsx
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/MoneyOwedCard.tsx
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 4 more
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 4 more
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx, /src/pages/billing/CartPanel.tsx, /src/pages/billing/BillsPage.tsx, /src/pages/customers/CustomersPage.tsx
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx, /src/pages/billing/CartPanel.tsx, /src/pages/billing/BillsPage.tsx, /src/pages/customers/CustomersPage.tsx
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 7 more
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 4 more
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 4 more
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 4 more
+5:38:22 PM [vite] (client) hmr update /src/index.css
+5:38:22 PM [vite] (client) hmr update /src/index.css
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 7 more
+5:38:22 PM [vite] (client) hmr update /src/index.css, /src/components/ui/SampleDataNote.tsx
+5:38:42 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx, /src/pages/billing/CartPanel.tsx, /src/pages/billing/BillsPage.tsx, /src/pages/customers/CustomersPage.tsx
+5:38:42 PM [vite] (client) hmr update /src/index.css
+5:38:42 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 4 more
+5:38:42 PM [vite] (client) hmr update /src/index.css, /src/pages/home/TodayFigures.tsx, /src/layout/TopBar.tsx, /src/pages/home/HeldBillsCard.tsx, /src/pages/home/SalesByHourCard.tsx, /src/pages/home/LastSevenDaysCard.tsx, /src/pages/home/MoneyOwedCard.tsx, /src/pages/home/PaymentMixCard.tsx, /src/pages/billing/BillingPage.tsx, /src/pages/billing/ProductPanel.tsx, /src/pages/billing/PayDialog.tsx, /src/pages/billing/HeldBillsPage.tsx, /src/pages/billing/BillsPage.tsx, /src/components/billing/MarkPaidDialog.tsx and 4 more
+5:38:56 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/BillNumbersPage.tsx
+5:40:41 PM [vite] (client) hmr update /src/pages/billing/BillingPage.tsx, /src/index.css
+5:41:58 PM [vite] (client) hmr update /src/index.css, /src/components/billing/DateRangeFilter.tsx
+5:41:59 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/BillNumbersPage.tsx
+5:43:36 PM [vite] (client) hmr update /src/index.css
+5:49:32 PM [vite] (client) hmr update /src/index.css, /src/pages/customers/CustomersPage.tsx
+5:49:33 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx, /src/pages/billing/CartPanel.tsx, /src/pages/billing/BillsPage.tsx, /src/pages/customers/CustomersPage.tsx
+5:49:33 PM [vite] (client) hmr update /src/index.css, /src/pages/billing/CustomerPickerDialog.tsx, /src/pages/billing/CartPanel.tsx, /src/pages/billing/BillsPage.tsx, /src/pages/customers/CustomersPage.tsx
+5:49:58 PM [vite] (client) hmr update /src/index.css, /src/pages/customers/CustomerMapDialog.tsx
+5:49:58 PM [vite] (client) hmr update /src/index.css
+5:50:09 PM [vite] (client) hmr update /src/index.css
+5:50:45 PM [vite] (client) page reload src/routes.tsx
+5:50:49 PM [vite] (client) hmr update /src/index.css, /src/pages/customers/CustomersPage.tsx
+5:52:04 PM [vite] (client) hmr update /src/index.css, /src/pages/customers/CustomerFormPage.tsx
+5:53:05 PM [vite] (client) hmr update /src/index.css
+6:21:57 PM [vite] http proxy error: /api/v1/auth/token/refresh/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:22:23 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:22:24 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:22:53 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:22:54 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:22:54 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:22:55 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:23:25 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:23:26 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:23:54 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:23:55 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:23:56 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:23:57 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:24:27 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:24:28 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:24:55 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:24:56 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:24:58 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:24:59 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:25:29 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:25:30 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:25:56 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:25:57 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:26:00 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:26:01 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:26:31 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:26:33 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:26:53 PM [vite] http proxy error: /api/v1/auth/profile/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:26:57 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:26:58 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:27:03 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:27:04 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:27:34 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:27:35 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:27:58 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:27:59 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:28:05 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:28:06 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:28:36 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:28:37 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:28:59 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:29:00 PM [vite] http proxy error: /api/v1/reports/today/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:29:07 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:29:08 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:29:38 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:29:39 PM [vite] http proxy error: /api/v1/sales/carts/?status=HELD&page_size=50
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+6:29:54 PM [vite] http proxy error: /api/v1/auth/token/refresh/
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)

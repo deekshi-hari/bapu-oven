@@ -1,0 +1,12 @@
+# Runtime dependencies for the bakery backend.
+# Django is kept on the 5.2 LTS line (security support until April 2028).
+Django>=5.2.19,<6.0
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-filter==26.2
+drf-spectacular==0.30.0
+# Swagger UI / ReDoc files served locally (docs work offline; no CDN)
+drf-spectacular-sidecar==2026.10.1
+django-cors-headers==4.9.0
+django-environ==0.14.0
+whitenoise==6.12.0
